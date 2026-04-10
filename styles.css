@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: #58452d;
+    color: #b1967c;
+}
+
+/* HERO */
+.hero {
+    background: url('img/—Pngtree—coffee\ vector\ banner\ material_860159.png') center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.contenido {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+}
+
+/* NAV */
+nav a {
+    margin: 10px;
+    color: #423420;
+    text-decoration: none;
+}
+
+/* GRID MENU */
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.item {
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.item i {
+    font-size: 40px;
+    color: #8b5e3c;
+}
+
+.item:hover{
+     transform:translateY(-10px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* TESTIMONIOS */
+.item-testimonios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 30px;
+}
+
+.card {
+    background: #fff;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.content {
+    padding: 10px;
+}
+/* FOOTER GRID */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: #3b2a1a;
+    color: #fff;
+    padding: 20px;
+}
+
+.pie {
+    text-align: center;
+    background: #2a1d12;
+    color: #fff;
+    padding: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+}
